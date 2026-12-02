@@ -11,13 +11,41 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:03:01 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:29:16 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Binary_Search</title>
+      <link>http://localhost:1313/tags/binary_search/</link>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
+      <guid>http://localhost:1313/tags/binary_search/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hard</title>
+      <link>http://localhost:1313/tags/hard/</link>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
+      <guid>http://localhost:1313/tags/hard/</guid>
+      <description></description>
+    </item>
     <item>
       <title>LeetCode</title>
       <link>http://localhost:1313/tags/leetcode/</link>
-      <pubDate>Fri, 27 Nov 2026 22:03:01 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
       <guid>http://localhost:1313/tags/leetcode/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Split Array Largest Sum</title>
+      <link>http://localhost:1313/tags/split-array-largest-sum/</link>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
+      <guid>http://localhost:1313/tags/split-array-largest-sum/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swift</title>
+      <link>http://localhost:1313/tags/swift/</link>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
+      <guid>http://localhost:1313/tags/swift/</guid>
       <description></description>
     </item>
     <item>
@@ -39,13 +67,6 @@
       <link>http://localhost:1313/tags/sliding_window/</link>
       <pubDate>Fri, 27 Nov 2026 22:03:01 +0300</pubDate>
       <guid>http://localhost:1313/tags/sliding_window/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Swift</title>
-      <link>http://localhost:1313/tags/swift/</link>
-      <pubDate>Fri, 27 Nov 2026 22:03:01 +0300</pubDate>
-      <guid>http://localhost:1313/tags/swift/</guid>
       <description></description>
     </item>
     <item>
@@ -144,13 +165,6 @@
       <link>http://localhost:1313/tags/greedy/</link>
       <pubDate>Sun, 25 Oct 2026 18:51:38 +0300</pubDate>
       <guid>http://localhost:1313/tags/greedy/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Hard</title>
-      <link>http://localhost:1313/tags/hard/</link>
-      <pubDate>Sun, 25 Oct 2026 18:51:38 +0300</pubDate>
-      <guid>http://localhost:1313/tags/hard/</guid>
       <description></description>
     </item>
     <item>
@@ -277,13 +291,6 @@
       <link>http://localhost:1313/tags/linked_list/</link>
       <pubDate>Fri, 18 Sep 2026 23:10:02 +0300</pubDate>
       <guid>http://localhost:1313/tags/linked_list/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Binary_Search</title>
-      <link>http://localhost:1313/tags/binary_search/</link>
-      <pubDate>Sat, 12 Sep 2026 00:57:14 +0300</pubDate>
-      <guid>http://localhost:1313/tags/binary_search/</guid>
       <description></description>
     </item>
     <item>

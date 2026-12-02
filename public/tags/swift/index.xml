@@ -11,8 +11,24 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:03:01 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:29:16 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/swift/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LeetCode - Split Array Largest Sum</title>
+      <link>http://localhost:1313/posts/leetcode-split-array-largest-sum/</link>
+      <pubDate>Wed, 02 Dec 2026 20:29:16 +0300</pubDate>
+      <guid>http://localhost:1313/posts/leetcode-split-array-largest-sum/</guid>
+      <description>&lt;h3 id=&#34;the-problem&#34;&gt;The problem&lt;/h3&gt;
+&lt;p&gt;Given an integer array &lt;code&gt;nums&lt;/code&gt; and an integer &lt;code&gt;k&lt;/code&gt;, split &lt;code&gt;nums&lt;/code&gt; into &lt;code&gt;k&lt;/code&gt; non-empty subarrays such that the largest sum of any subarray is &lt;strong&gt;minimized&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Return &lt;em&gt;the minimized largest sum of the split&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;subarray&lt;/strong&gt; is a contiguous part of the array.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Example 1:&lt;/strong&gt;&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: nums = [7,2,5,10,8], k = 2
+Output: 18
+Explanation: There are four ways to split nums into two subarrays.
+The best way is to split it into [7,2,5] and [10,8], where the largest sum among the two subarrays is only 18.
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Example 2:&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LeetCode - Minimum Size Subarray Sum</title>
       <link>http://localhost:1313/posts/leetcode-minimum-size-subarray-sum/</link>
