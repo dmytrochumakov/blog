@@ -11,8 +11,39 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:03:01 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:24:38 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/medium/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LeetCode - Reverse Linked List II</title>
+      <link>http://localhost:1313/posts/leetcode-reverse-linked-list-ii/</link>
+      <pubDate>Mon, 07 Dec 2026 19:24:38 +0300</pubDate>
+      <guid>http://localhost:1313/posts/leetcode-reverse-linked-list-ii/</guid>
+      <description>&lt;h3 id=&#34;the-problem&#34;&gt;The problem&lt;/h3&gt;
+&lt;p&gt;Given the &lt;code&gt;head&lt;/code&gt; of a singly linked list and two integers &lt;code&gt;left&lt;/code&gt; and &lt;code&gt;right&lt;/code&gt; where &lt;code&gt;left &amp;lt;= right&lt;/code&gt;, reverse the nodes of the list from position &lt;code&gt;left&lt;/code&gt; to position &lt;code&gt;right&lt;/code&gt;, and return &lt;em&gt;the reversed list&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Example 1:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+    
+    &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-6403d&#34; hidden&gt;
+    &lt;label for=&#34;zoomCheck-6403d&#34;&gt;
+        &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; 
+            src=&#34;images/rev2ex2.jpg#center&#34; alt=&#34;alt image&#34; 
+             /&gt;
+    &lt;/label&gt;
+&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: head = [1,2,3,4,5], left = 2, right = 4
+Output: [1,4,3,2,5]
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Example 2:&lt;/strong&gt;&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: head = [5], left = 1, right = 1
+Output: [5]
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Constraints:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The number of nodes in the list is &lt;code&gt;n&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;1 &amp;lt;= n &amp;lt;= 500&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;-500 &amp;lt;= Node.val &amp;lt;= 500&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;1 &amp;lt;= left &amp;lt;= right &amp;lt;= n&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Follow up:&lt;/strong&gt; Could you do it in one pass?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LeetCode - Minimum Size Subarray Sum</title>
       <link>http://localhost:1313/posts/leetcode-minimum-size-subarray-sum/</link>
