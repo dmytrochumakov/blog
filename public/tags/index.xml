@@ -11,34 +11,48 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:33 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:35:20 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Insert Into a Binary Search Tree</title>
-      <link>http://localhost:1313/tags/insert-into-a-binary-search-tree/</link>
-      <pubDate>Thu, 17 Dec 2026 18:50:33 +0300</pubDate>
-      <guid>http://localhost:1313/tags/insert-into-a-binary-search-tree/</guid>
+      <title>Extra Characters in a String</title>
+      <link>http://localhost:1313/tags/extra-characters-in-a-string/</link>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
+      <guid>http://localhost:1313/tags/extra-characters-in-a-string/</guid>
       <description></description>
     </item>
     <item>
       <title>LeetCode</title>
       <link>http://localhost:1313/tags/leetcode/</link>
-      <pubDate>Thu, 17 Dec 2026 18:50:33 +0300</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
       <guid>http://localhost:1313/tags/leetcode/</guid>
       <description></description>
     </item>
     <item>
       <title>Medium</title>
       <link>http://localhost:1313/tags/medium/</link>
-      <pubDate>Thu, 17 Dec 2026 18:50:33 +0300</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
       <guid>http://localhost:1313/tags/medium/</guid>
       <description></description>
     </item>
     <item>
       <title>Swift</title>
       <link>http://localhost:1313/tags/swift/</link>
-      <pubDate>Thu, 17 Dec 2026 18:50:33 +0300</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
       <guid>http://localhost:1313/tags/swift/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tries</title>
+      <link>http://localhost:1313/tags/tries/</link>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
+      <guid>http://localhost:1313/tags/tries/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Insert Into a Binary Search Tree</title>
+      <link>http://localhost:1313/tags/insert-into-a-binary-search-tree/</link>
+      <pubDate>Thu, 17 Dec 2026 18:50:33 +0300</pubDate>
+      <guid>http://localhost:1313/tags/insert-into-a-binary-search-tree/</guid>
       <description></description>
     </item>
     <item>

@@ -11,8 +11,22 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:50:33 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:35:20 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LeetCode - Extra Characters in a String</title>
+      <link>http://localhost:1313/posts/leetcode-extra-characters-in-a-string/</link>
+      <pubDate>Wed, 23 Dec 2026 18:35:20 +0300</pubDate>
+      <guid>http://localhost:1313/posts/leetcode-extra-characters-in-a-string/</guid>
+      <description>&lt;h3 id=&#34;the-problem&#34;&gt;The problem&lt;/h3&gt;
+&lt;p&gt;You are given a &lt;strong&gt;0-indexed&lt;/strong&gt; string &lt;code&gt;s&lt;/code&gt; and a dictionary of words &lt;code&gt;dictionary&lt;/code&gt;. You have to break &lt;code&gt;s&lt;/code&gt; into one or more &lt;strong&gt;non-overlapping&lt;/strong&gt; substrings such that each substring is present in &lt;code&gt;dictionary&lt;/code&gt;. There may be some &lt;strong&gt;extra characters&lt;/strong&gt; in &lt;code&gt;s&lt;/code&gt; which are not present in any of the substrings.&lt;/p&gt;
+&lt;p&gt;Return &lt;em&gt;the &lt;strong&gt;minimum&lt;/strong&gt; number of extra characters left over if you break up&lt;/em&gt; &lt;code&gt;s&lt;/code&gt; &lt;em&gt;optimally.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Example 1:&lt;/strong&gt;&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: s = &amp;#34;leetscode&amp;#34;, dictionary = [&amp;#34;leet&amp;#34;,&amp;#34;code&amp;#34;,&amp;#34;leetcode&amp;#34;]
+Output: 1
+Explanation: We can break s in two substrings: &amp;#34;leet&amp;#34; from index 0 to 3 and &amp;#34;code&amp;#34; from index 5 to 8. There is only 1 unused character (at index 4), so we return 1.
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Example 2:&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LeetCode - Insert into a Binary Search Tree</title>
       <link>http://localhost:1313/posts/insert-into-a-binary-search-tree/</link>
