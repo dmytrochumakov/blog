@@ -11,8 +11,30 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:33:09 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:19:57 +0300</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/medium/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LeetCode - Reorganize String</title>
+      <link>http://localhost:1313/posts/leetcode-reorganize-string/</link>
+      <pubDate>Fri, 01 Jan 2027 15:19:57 +0300</pubDate>
+      <guid>http://localhost:1313/posts/leetcode-reorganize-string/</guid>
+      <description>&lt;h3 id=&#34;the-problem&#34;&gt;The problem&lt;/h3&gt;
+&lt;p&gt;Given a string &lt;code&gt;s&lt;/code&gt;, rearrange the characters of &lt;code&gt;s&lt;/code&gt; so that any two adjacent characters are not the same.&lt;/p&gt;
+&lt;p&gt;Return &lt;em&gt;any possible rearrangement of&lt;/em&gt; &lt;code&gt;s&lt;/code&gt; &lt;em&gt;or return&lt;/em&gt; &lt;code&gt;&amp;quot;&amp;quot;&lt;/code&gt; &lt;em&gt;if not possible&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Example 1:&lt;/strong&gt;&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: s = &amp;#34;aab&amp;#34;
+Output: &amp;#34;aba&amp;#34;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Example 2:&lt;/strong&gt;&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Input: s = &amp;#34;aaab&amp;#34;
+Output: &amp;#34;&amp;#34;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;strong&gt;Constraints:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;1 &amp;lt;= s.length &amp;lt;= 500&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;s&lt;/code&gt; consists of lowercase English letters.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;explanation&#34;&gt;Explanation&lt;/h4&gt;
+&lt;p&gt;Happy New Year! I hope this year brings you plenty of joy and wonderful memories.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LeetCode - Permutations II</title>
       <link>http://localhost:1313/posts/leetcode-permutations-ii/</link>
